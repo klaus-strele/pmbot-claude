@@ -1,0 +1,98 @@
+[
+  {
+    "proxyWallet": "0xLOWS",
+    "conditionId": "0xLOWS0000",
+    "asset": "tok_0",
+    "avgPrice": "0.4000",
+    "totalBought": "100.0",
+    "realizedPnl": "12.0000",
+    "timestamp": 1700000000,
+    "title": "POLITICS market 0",
+    "outcome": "Yes",
+    "endDate": "2024-01-01"
+  },
+  {
+    "proxyWallet": "0xLOWS",
+    "conditionId": "0xLOWS0001",
+    "asset": "tok_1",
+    "avgPrice": "0.4000",
+    "totalBought": "100.0",
+    "realizedPnl": "12.0000",
+    "timestamp": 1700086400,
+    "title": "POLITICS market 1",
+    "outcome": "Yes",
+    "endDate": "2024-01-01"
+  },
+  {
+    "proxyWallet": "0xLOWS",
+    "conditionId": "0xLOWS0002",
+    "asset": "tok_2",
+    "avgPrice": "0.4000",
+    "totalBought": "100.0",
+    "realizedPnl": "12.0000",
+    "timestamp": 1700172800,
+    "title": "POLITICS market 2",
+    "outcome": "Yes",
+    "endDate": "2024-01-01"
+  },
+  {
+    "proxyWallet": "0xLOWS",
+    "conditionId": "0xLOWS0003",
+    "asset": "tok_3",
+    "avgPrice": "0.4000",
+    "totalBought": "100.0",
+    "realizedPnl": "12.0000",
+    "timestamp": 1700259200,
+    "title": "POLITICS market 3",
+    "outcome": "Yes",
+    "endDate": "2024-01-01"
+  },
+  {
+    "proxyWallet": "0xLOWS",
+    "conditionId": "0xLOWS0004",
+    "asset": "tok_4",
+    "avgPrice": "0.4000",
+    "totalBought": "100.0",
+    "realizedPnl": "12.0000",
+    "timestamp": 1700345600,
+    "title": "POLITICS market 4",
+    "outcome": "Yes",
+    "endDate": "2024-01-01"
+  },
+  {
+    "proxyWallet": "0xLOWS",
+    "conditionId": "0xLOWS0005",
+    "asset": "tok_5",
+    "avgPrice": "0.4000",
+    "totalBought": "100.0",
+    "realizedPnl": "12.0000",
+    "timestamp": 1700432000,
+    "title": "POLITICS market 5",
+    "outcome": "Yes",
+    "endDate": "2024-01-01"
+  },
+  {
+    "proxyWallet": "0xLOWS",
+    "conditionId": "0xLOWS0006",
+    "asset": "tok_6",
+    "avgPrice": "0.4000",
+    "totalBought": "100.0",
+    "realizedPnl": "12.0000",
+    "timestamp": 1700518400,
+    "title": "POLITICS market 6",
+    "outcome": "Yes",
+    "endDate": "2024-01-01"
+  },
+  {
+    "proxyWallet": "0xLOWS",
+    "conditionId": "0xLOWS0007",
+    "asset": "tok_7",
+    "avgPrice": "0.4000",
+    "totalBought": "100.0",
+    "realizedPnl": "12.0000",
+    "timestamp": 1700604800,
+    "title": "POLITICS market 7",
+    "outcome": "Yes",
+    "endDate": "2024-01-01"
+  }
+]

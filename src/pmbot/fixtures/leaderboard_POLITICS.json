@@ -1,0 +1,26 @@
+[
+  {
+    "proxyWallet": "0xLUCK",
+    "userName": "lucky",
+    "pnl": "780.0",
+    "vol": "6000"
+  },
+  {
+    "proxyWallet": "0xWIN0",
+    "userName": "winner",
+    "pnl": "372.0",
+    "vol": "12000"
+  },
+  {
+    "proxyWallet": "0xMMMM",
+    "userName": "mm",
+    "pnl": "20.0",
+    "vol": "400000"
+  },
+  {
+    "proxyWallet": "0xLOWS",
+    "userName": "newbie",
+    "pnl": "96.0",
+    "vol": "800"
+  }
+]
